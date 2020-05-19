@@ -11,6 +11,7 @@ bb = branch -vv
 
 ## branch list
 bl = branch --list
+
 ## show commits on $2 that are not in $1
 cdiff = "!f() { git cherry -v --abbrev $1 $2; }; f"
 
